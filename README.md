@@ -683,12 +683,12 @@ erDiagram
 
 ```mermaid
 flowchart LR
-    subgraph Public APIs
+    subgraph "Public APIs"
         D["GET /api/dashboard<br/>Aggregate Stats"]
         M["GET /api/metrics<br/>Time Series"]
     end
 
-    subgraph CRUD APIs
+    subgraph "CRUD APIs"
         S["/api/services<br/>GET POST PUT DELETE"]
         I["/api/infrastructure<br/>GET POST PUT DELETE"]
         A["/api/alerts<br/>GET POST PUT DELETE"]
@@ -698,7 +698,7 @@ flowchart LR
         TM["/api/team<br/>GET POST PUT DELETE"]
     end
 
-    subgraph Auth (Available)
+    subgraph "Auth (Available)"
         AU["NextAuth.js<br/>Ready to Enable"]
     end
 ```
