@@ -1,0 +1,13 @@
+# Railway Deployment Configuration
+# Docs: https://docs.railway.app/reference/railwaytoml
+
+[build]
+builder = "nixpacks"
+buildCommand = "npx prisma generate && npm run build"
+
+[deploy]
+startCommand = "node server.js"
+healthcheckPath = "/api/dashboard"
+healthcheckTimeout = 30
+restartPolicyType = "on_failure"
+restartPolicyMaxRetries = 3
